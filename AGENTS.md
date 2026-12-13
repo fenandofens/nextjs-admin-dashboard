@@ -1,6 +1,6 @@
-# NextAdmin Pro — AI Agent Rules
+# Fyne Portal — AI Agent Rules
 
-> Next.js admin dashboard template · Tailwind CSS · React Aria · Recharts · TanStack Table
+> Fyne Digital admin portal · Tailwind CSS · React Aria · Recharts · TanStack Table
 
 ## Project structure
 
