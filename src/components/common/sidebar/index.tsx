@@ -1,9 +1,8 @@
 'use client';
 
-import { buttonStyles } from '@/components/tailgrids/core/button';
 import { CollapsibleGroup } from '@/components/tailgrids/core/collapsible';
+import { BrandLogo } from '@/components/common/brand-logo';
 import { cn } from '@/utils/cn';
-import { Logo, LogoWithText, LogoWithTextDark } from '@/utils/icon';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useMemo, useState } from 'react';
@@ -49,12 +48,9 @@ export default function Sidebar({
             >
                 <Link href='/'>
                     {isSidebarOpen ? (
-                        <>
-                            <LogoWithText className='dark:hidden' />
-                            <LogoWithTextDark className='hidden dark:block' />
-                        </>
+                        <BrandLogo withText />
                     ) : (
-                        <Logo />
+                        <BrandLogo />
                     )}
                 </Link>
 
@@ -129,22 +125,11 @@ export default function Sidebar({
                 <div className='px-4 py-4'>
                     <div className='rounded-2xl bg-background-gray-primary px-4 py-5 text-center'>
                         <p className='mb-2 leading-6 font-semibold text-text-primary'>
-                            Upgrade to Pro
+                            New features coming soon
                         </p>
                         <small className='text-sm leading-5 tracking-[-0.15px] text-text-tertiary'>
-                            Get all dashboard and 200+ essential UI elements
+                            More tools for bookings, customer management, and reporting are on the way.
                         </small>
-                        <Link
-                            href='https://nextadmin.co/pricing'
-                            className={buttonStyles({
-                                size: 'lg',
-                                className: 'mt-4 h-10 w-full bg-brand-500',
-                            })}
-                            target='_blank'
-                            rel='noopener noreferrer'
-                        >
-                            Upgrade to Pro
-                        </Link>
                     </div>
                 </div>
             )}

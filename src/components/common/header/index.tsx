@@ -1,11 +1,11 @@
 "use client";
 
 import { MenuIcon, SearchIcon } from "@/components/common/header/icons";
+import { BrandLogo } from "@/components/common/brand-logo";
 import ThemeToggle from "@/components/common/header/theme-toggle";
 import { UserProfileButton } from "@/components/common/header/user-profile";
 import { ThreeDots } from "@/components/common/sidebar/icon";
 import { cn } from "@/utils/cn";
-import { LogoWithText, LogoWithTextDark } from "@/utils/icon";
 import Link from "next/link";
 import React from "react";
 import { NotificationsButton } from "./notifications";
@@ -34,8 +34,7 @@ export default function Header({ onMenuClick }: { onMenuClick?: () => void }) {
 
           {/* Center: Logo */}
           <Link href="/" className="flex items-center justify-center">
-            <LogoWithText className="dark:hidden" />
-            <LogoWithTextDark className="hidden dark:block" />
+            <BrandLogo withText />
           </Link>
 
           {/* Right: Three-dot */}

@@ -61,6 +61,12 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) and you're good. **Happy coding**!
 
+## Local demo sign-in
+
+The `/login` page has a development-only demo sign-in endpoint. Set `FYNE_DEMO_EMAIL` and `FYNE_DEMO_PASSWORD` in the ignored `.env.development.local` file before running `npm run dev`. These values are not committed.
+
+This is a mock preview only: it does not use Supabase, create a protected session, or secure dashboard routes/data. The endpoint returns 404 outside development. Do not use real or reused passwords, and do not deploy this as authentication.
+
 ## Working with AI agents
 
 Open the project in Claude Code, Cursor, Codex, Copilot, or Zed. Your agent reads `AGENTS.md` and the skill files, then builds inside the structure that's already there, so folders, naming, and styling stay the same across sessions.
