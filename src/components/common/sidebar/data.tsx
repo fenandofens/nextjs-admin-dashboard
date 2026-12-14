@@ -1,10 +1,7 @@
 import {
-  AlphabetIcon,
   HomeIcon,
-  PieChartIcon,
   TableIcon,
   UserIcon,
-  Widget4Icon,
   WindowIcon
 } from "./icon";
 
@@ -17,109 +14,46 @@ export const NAV_DATA = [
         icon: <HomeIcon />,
         items: [
           {
-            title: "E-commerce",
-            url: "/",
+            title: "Overview",
+            url: "/dashboard",
           },
-          
         ],
-      },   
+      },
       {
-        title: "Profile",
-        url: "/profile",
+        title: "CRM",
+        url: "/crm",
         icon: <UserIcon />,
         items: [],
       },
       {
-        title: "Forms",
-        icon: <AlphabetIcon />,
-        items: [
-          {
-            title: "Form Elements",
-            url: "/form-elements",
-          },
-        ],
-      },
-      {
-        title: "Tables",
-        url: "/tables",
+        title: "Bookings",
+        url: "/bookings",
         icon: <TableIcon />,
-        items: [
-          {
-            title: "Basic Tables",
-            url: "/tables/basic-tables",
-          },
-        ],
+        items: [],
       },
       {
-        title: "Pages",
+        title: "Inbox",
+        url: "/inbox",
         icon: <WindowIcon />,
-        items: [
-          {
-            title: "Error Page",
-            url: "/error-page",
-          },
-          {
-            title: "Terms & Conditions",
-            url: "/terms-and-conditions",
-          },
-          {
-            title: "Mail Success",
-            url: "/mail-success",
-          },
-        ],
-      },
-    ],
-  },
-  {
-    label: "OTHERS",
-    items: [
-      {
-        title: "Charts",
-        icon: <PieChartIcon />,
-        items: [
-          {
-            title: "Line Charts",
-            url: "/charts/line-charts",
-          },
-          {
-            title: "Bar Charts",
-            url: "/charts/bar-charts",
-          },
-          {
-            title: "Pie Charts",
-            url: "/charts/pie-charts",
-          },
-        ],
+        items: [],
       },
       {
-        title: "UI Elements",
-        icon: <Widget4Icon />,
-        items: [
-          {
-            title: "Accordion",
-            url: "/ui-elements/accordion",
-          },
-          {
-            title: "Avatars",
-            url: "/ui-elements/avatars",
-          },
-          {
-            title: "Buttons",
-            url: "/ui-elements/buttons",
-          },
-          {
-            title: "Breadcrumbs",
-            url: "/ui-elements/breadcrumbs",
-          },
-          {
-            title: "Progress",
-            url: "/ui-elements/progress",
-          },
-          {
-            title: "Tooltips",
-            url: "/ui-elements/tooltips",
-          },
-        ],
+        title: "Reports",
+        url: "/reports",
+        icon: <TableIcon />,
+        items: [],
+      },
+      {
+        title: "Onboarding",
+        url: "/onboarding",
+        icon: <UserIcon />,
+        items: [],
+      },
+      {
+        title: "Settings",
+        url: "/settings",
+        icon: <UserIcon />,
+        items: [],
       },
     ],
   },

@@ -5,6 +5,7 @@ import Sidebar from "@/components/common/sidebar";
 import { SheetContent, SheetOverlay, SheetTitle } from "@/components/tailgrids/core/sheet";
 import { cn } from "@/utils/cn";
 import { ReactNode, useState } from "react";
+import { PortalThemeScope } from "./portal-theme-scope";
 
 export default function WithLayout({ children }: { children: ReactNode }) {
   // XL+ sidebar expand/collapse state
@@ -15,7 +16,8 @@ export default function WithLayout({ children }: { children: ReactNode }) {
   const toggleSidebar = () => setIsSidebarOpen((prev) => !prev);
 
   return (
-    <div className="flex h-full">
+    <PortalThemeScope>
+      <div className="flex h-full">
       {/*  Desktop sidebar (xl+) — always in DOM, toggles width  */}
       <aside
         style={{
@@ -61,6 +63,7 @@ export default function WithLayout({ children }: { children: ReactNode }) {
           </main>
         </div>
       </div>
-    </div>
+      </div>
+    </PortalThemeScope>
   );
 }
